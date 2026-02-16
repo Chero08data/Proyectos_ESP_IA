@@ -1,0 +1,12 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+# Entornos de Python
+__pycache__/
+*.pyc
+.env
+# videos
+*.mp4
+*.avi
+*.mov
+*.mkv
